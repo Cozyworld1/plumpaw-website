@@ -1,0 +1,19 @@
+@font-face { font-family: Titel; src: url(titel.woff2); font-weight: 800; font-display: swap; }
+@font-face { font-family: Text; src: url(text.woff2); font-weight: 600; font-display: swap; }
+* { box-sizing: border-box; } html { scroll-behavior: smooth; }
+body { margin: 0; background: #fbe9d6; color: #6b4032; font: 600 1.06rem/1.6 Text, system-ui, sans-serif; }
+h1, h2, h3 { font-family: Titel, system-ui, sans-serif; line-height: 1.12; text-wrap: balance; } a { color: #7a4a99; } img, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 4px solid #b387cc; outline-offset: 3px; border-radius: 8px; }
+header, footer, .breit { max-width: 1040px; margin: auto; padding: 0 20px; }
+header { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+.marke { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; font: 800 1.5rem/1 Titel, sans-serif; } .marke svg { width: 44px; }
+.held { text-align: center; padding: 34px 20px 48px; } .held svg { width: min(210px, 50vw); margin: auto; } .held h1 { font-size: clamp(2.2rem, 8vw, 4rem); margin: 18px 0 10px; } .held p { max-width: 34em; margin: 0 auto; }
+.spiel { background: #e3d0ec; padding: 52px 0; } .spiel .breit { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; } .spiel h2 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 12px; }
+.spiel ul { padding: 0; list-style: none; } .spiel li { margin: 8px 0; }
+.bald, .laden { display: inline-block; margin-top: 10px; padding: 12px 22px; border: 3px solid #6b4032; border-radius: 18px; font-weight: 800; color: #6b4032; background: #fbf4e6; text-decoration: none; } .laden { background: #f4b9aa; box-shadow: 0 5px 0 #6b4032; }
+.bilder { display: flex; align-items: flex-start; gap: 14px; padding-bottom: 34px; } .bilder img { width: calc(50% - 7px); height: auto; border: 4px solid #6b4032; border-radius: 26px; } .bilder img + img { margin-top: 34px; }
+.mail { text-align: center; padding: 74px 20px 56px; } .mail h2 { font-size: 2rem; margin: 0 0 8px; } .mail p { overflow-wrap: anywhere; }
+footer { padding: 26px 20px 40px; display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: center; border-top: 3px solid #6b403222; } footer a { color: inherit; padding: 6px 0; }
+.text { max-width: 700px; margin: auto; padding: 10px 20px 60px; overflow-wrap: anywhere; } .text h1 { font-size: clamp(1.9rem, 7vw, 2.7rem); } .text h2 { margin-top: 1.7em; }
+@media (max-width: 760px) { .spiel .breit { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: no-preference) { .held svg { animation: huepf 2.4s ease-in-out infinite alternate; } @keyframes huepf { to { transform: translateY(-9px) rotate(2deg); } } }
